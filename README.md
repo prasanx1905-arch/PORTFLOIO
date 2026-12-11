@@ -1,8 +1,4 @@
-# Ex01 Portfolio
-## Date:14/03/2025
-
-## Name: TARANIKKA A
-## REG NO:212223220115
+# Portfolio
 
 ## AIM
 To create a Portfolio using HTML and CSS.
